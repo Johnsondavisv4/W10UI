@@ -3,9 +3,9 @@ DRIVER INTEGRATION (W10UI)
 Enable AddDrivers=1 in W10UI.ini.
 Place extracted drivers in these folders:
 
-  ALL   : Windows, Setup (WinPE), and Recovery (WinRE).
-  OS    : Windows only.
-  WinPE : Setup and Recovery only.
+  ALL   : Installed Windows (including OOBE), Windows Setup (WinPE), and Recovery (WinRE).
+  OS    : Installed Windows, including the first-run OOBE experience.
+  WinPE : Windows Setup (boot.wim) and Recovery (winre.wim) only.
 
 Subfolders are scanned automatically. Keep all driver files together
 (.inf, .sys, .cat, etc.). Extract .exe/.msi packages first.

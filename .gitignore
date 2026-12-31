@@ -25,8 +25,8 @@
 !/W10UI/W10UI.cmd
 !/W10UI/W10UI.ini
 !/W10UI/Drivers/
-!/W10UI/Drivers/ALL/
-!/W10UI/Drivers/ALL/info.txt
+!/W10UI/Drivers/OS/
+!/W10UI/Drivers/OS/info.txt
 !/W10UI/bin/
 !/W10UI/bin/*
 !/W10UI/bin/bin64/
@@ -39,8 +39,8 @@
 !/uup-converter-wimlib/create_virtual_editions.cmd
 !/uup-converter-wimlib/ConvertConfig.ini
 !/uup-converter-wimlib/Drivers/
-!/uup-converter-wimlib/Drivers/ALL/
-!/uup-converter-wimlib/Drivers/ALL/info.txt
+!/uup-converter-wimlib/Drivers/OS/
+!/uup-converter-wimlib/Drivers/OS/info.txt
 !/uup-converter-wimlib/bin/
 !/uup-converter-wimlib/bin/*
 !/uup-converter-wimlib/bin/bin64/
