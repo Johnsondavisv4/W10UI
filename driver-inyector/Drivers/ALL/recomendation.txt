@@ -1,0 +1,11 @@
+RECOMMENDED DRIVERS FOR /ALL
+
+- Ethernet (LAN)
+
+Drivers placed here are injected into:
+  - Installed Windows (including OOBE)
+  - Windows Setup (boot.wim / WinPE)
+  - Windows Recovery (winre.wim / WinRE)
+
+Keep all driver files together (.inf, .sys, .cat, etc.) and ensure
+compatibility with the target Windows version and architecture.

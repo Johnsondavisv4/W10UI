@@ -1,0 +1,13 @@
+RECOMMENDED DRIVERS FOR /OS
+
+- Wi-Fi
+- Bluetooth (BT)
+- Audio
+- GPU**
+
+** GPU: It is recommended to install GPU drivers once the OS has booted,
+   but if you decide to inject them from here, ensure compatibility
+   with the target Windows version and architecture.
+
+Drivers placed here are injected into Installed Windows (install.wim /
+offline OS) only, including the first-run OOBE experience.

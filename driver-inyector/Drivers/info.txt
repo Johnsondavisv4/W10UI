@@ -1,6 +1,6 @@
-DRIVER INTEGRATION (UUP CONVERTER WIMLIB)
+DRIVER INTEGRATION (DRIVER INJECTOR)
 
-Enable AddDrivers=1 in ConvertConfig.ini.
+Configure Drv_Source in config.ini (default is \Drivers).
 Place extracted drivers in these folders:
 
   ALL   : Installed Windows (including OOBE), Windows Setup (WinPE), and Recovery (WinRE).

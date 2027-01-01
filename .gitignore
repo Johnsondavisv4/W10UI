@@ -24,9 +24,6 @@
 !/W10UI/Remove_Failure_MountDir_TempDir.cmd
 !/W10UI/W10UI.cmd
 !/W10UI/W10UI.ini
-!/W10UI/Drivers/
-!/W10UI/Drivers/OS/
-!/W10UI/Drivers/OS/info.txt
 !/W10UI/bin/
 !/W10UI/bin/*
 !/W10UI/bin/bin64/
@@ -38,13 +35,27 @@
 !/uup-converter-wimlib/To_IoT_LTSC.cmd
 !/uup-converter-wimlib/create_virtual_editions.cmd
 !/uup-converter-wimlib/ConvertConfig.ini
-!/uup-converter-wimlib/Drivers/
-!/uup-converter-wimlib/Drivers/OS/
-!/uup-converter-wimlib/Drivers/OS/info.txt
 !/uup-converter-wimlib/bin/
 !/uup-converter-wimlib/bin/*
 !/uup-converter-wimlib/bin/bin64/
 !/uup-converter-wimlib/bin/bin64/*
+
+# 6. driver-inyector y sus binarios específicos
+!/driver-inyector/
+!/driver-inyector/driver-inyector.cmd
+!/driver-inyector/config.ini
+!/driver-inyector/Drivers/
+!/driver-inyector/Drivers/info.txt
+!/driver-inyector/Drivers/ALL/
+!/driver-inyector/Drivers/ALL/recomendation.txt
+!/driver-inyector/Drivers/OS/
+!/driver-inyector/Drivers/OS/recomendation.txt
+!/driver-inyector/Drivers/WinPE/
+!/driver-inyector/Drivers/WinPE/recomendation.txt
+!/driver-inyector/bin/
+!/driver-inyector/bin/*
+!/driver-inyector/bin/bin64/
+!/driver-inyector/bin/bin64/*
 
 # Archivos de registro temporales generados por UUP Converter
 /uup-converter-wimlib/bin/dism*.reg

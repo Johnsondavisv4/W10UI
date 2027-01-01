@@ -1,0 +1,8 @@
+RECOMMENDED DRIVERS FOR /WinPE
+
+- Drivers required exclusively during Windows Setup (boot.wim) and
+  Windows Recovery (winre.wim), such as storage/RAID/NVMe controllers
+  or WinPE-specific USB/network drivers not shared via /ALL.
+
+Drivers placed here are injected into boot.wim and winre.wim only.
+Note: Not all Windows drivers work in WinPE or WinRE.
